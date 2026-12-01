@@ -41,5 +41,6 @@ export default defineConfig({
       assetsInlineLimit: 0,
     },
   },
-  integrations: [guardPlaceholderSite(), sitemap()],
+  // shortcut: lastmod = waktu build (semua URL sama), ganti per-halaman kalau deploy sering tanpa ubah konten.
+  integrations: [guardPlaceholderSite(), sitemap({ lastmod: new Date() })],
 });
